@@ -3,19 +3,17 @@
 - Import module:  
 command: `from doomsday_clock import *`  
 
-- Get status:  
-command: `time = status()`  
+- Get status: 
+x = 0 - Full Resp. with extra text etc.
+x = 1 - Resp. without extra information
+x = 2 - Html Resp.
+
+command: `time = status(type=x)`  
 
 # Example response:
 
 - Get status:    
-`x seconds to midnight`   
-`still x seconds to midnight`   
-__   
-`x minutes to midnight`  
-`still x minutes to midnight`   
-__    
-`x hours to midnight`   
-`still x hours to midnight`    
+`x seconds to midnight`(minutes, hours)    
+`still x seconds to midnight`(minutes, hours)    
 ***
 
