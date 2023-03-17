@@ -1,9 +1,5 @@
 **Hey!**  
-Welcome to my IPweather pip package you can install it using `pip install IPweather` like the name says you can get the current weather using an ip address.
-The API´s to get the data are:
-
-[weather api](https://weatherdbi.herokuapp.com)  
-[ip to lat, long data](http://ip-api.com)  
+Welcome to my Doomsday-clockj pip package you can install it using `pip install doomsday-clock-status` like the name says you can get the current doomsday clock status since it doesnt have a api.
 
 **NOW make great Apps using this package!**
 
