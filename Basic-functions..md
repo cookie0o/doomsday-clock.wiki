@@ -19,7 +19,7 @@ command: `clock_img = doomsday.img()`
 `still x seconds to midnight`(minutes, hours)   
 
 - Get clock image:    
-`//upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Doomsday_clock_%281.5_minutes%29.svg/120px-Doomsday_clock_%281.5_minutes%29.svg.png`
+`//upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Doomsday_clock_%281.5_minutes%29.svg/120px-Doomsday_clock_%281.5_minutes%29.svg.png`   
 ![ex_img](//upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Doomsday_clock_%281.5_minutes%29.svg/120px-Doomsday_clock_%281.5_minutes%29.svg.png)
 ***
 
