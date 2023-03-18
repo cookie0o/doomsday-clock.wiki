@@ -20,6 +20,6 @@ command: `clock_img = doomsday.img()`
 
 - Get clock image:    
 `//upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Doomsday_clock_%281.5_minutes%29.svg/120px-Doomsday_clock_%281.5_minutes%29.svg.png`   
-![ex_img](//upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Doomsday_clock_%281.5_minutes%29.svg/120px-Doomsday_clock_%281.5_minutes%29.svg.png)
+![ex_img](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Doomsday_clock_%281.5_minutes%29.svg/120px-Doomsday_clock_%281.5_minutes%29.svg.png)
 ***
 
