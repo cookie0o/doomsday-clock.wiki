@@ -1,7 +1,7 @@
 # Commands:  
 
 - Import module:  
-command: `from doomsday_clock import *`  
+command: `from doomsday.clock import *`  
 
 - Get status:   
 x = 0 - Full Resp. with extra text etc.   
